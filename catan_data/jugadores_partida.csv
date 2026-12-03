@@ -1,0 +1,11 @@
+partida_id,jugador,orden_turno,puntos,ganador,poblados,ciudades,rutas,ruta_mas_larga,longitud_ruta,ejercito_mas_grande,caballeros,cartas_pv,madera,ladrillo,lana,trigo,mineral
+2,Augusto,1,5,0,5,0,8,0,4,0,1,0,0,0,0,0,0
+2,Pablo,2,2,0,2,0,7,0,5,0,2,0,0,0,0,0,0
+2,Emilio,3,10,1,4,1,8,1,6,1,3,0,0,0,0,0,0
+3,Augusto,1,10,1,5,0,9,1,9,0,2,3,0,0,0,0,0
+3,Pablo,2,6,0,2,0,5,0,5,1,3,2,0,0,0,0,0
+3,Emilio,3,7,0,3,2,9,0,8,0,1,0,0,0,0,0,0
+5,Pablo,1,6,0,3,1,6,0,3,0,1,1,0,0,0,0,0
+5,Augusto,2,10,1,4,3,9,0,4,0,0,0,0,0,0,0,0
+5,Emilio,3,6,0,1,2,6,0,5,0,1,1,0,0,0,0,0
+5,Gabriela,4,6,0,4,0,11,1,10,0,0,0,0,0,0,0,0
